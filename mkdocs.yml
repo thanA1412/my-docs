@@ -1,0 +1,115 @@
+site_name: Centralized Knowledge Base & SOP System
+site_description: Production-ready documentation repository and Standard Operating Procedures.
+site_author: Enterprise Operations Team
+site_url: https://thanA1412.github.io/my-docs/
+
+repo_name: thanA1412/my-docs
+repo_url: https://github.com/thanA1412/my-docs
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.prune
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: lime
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/thanA1412/my-docs
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started/index.md
+  - Installation Guides:
+      - Overview: installation/index.md
+      - Installing Git: installation/git.md
+      - Installing Docker Desktop: installation/docker-desktop.md
+  - Workflows & SOPs:
+      - Overview: workflow/index.md
+      - Cloning a Repository: workflow/cloning-repository.md
+      - Creating a Pull Request: workflow/pull-request.md
+      - Adding Hosts to Zabbix: workflow/zabbix-adding-hosts.md
+  - Tutorials: tutorials/index.md
+  - Standards: standards/index.md
+  - Tools: tools/index.md
+  - Troubleshooting:
+      - Overview: troubleshooting/index.md
+      - Common Git Errors: troubleshooting/git-errors.md
+  - FAQ: faq/index.md
+  - Checklists: checklist/index.md
+  - Glossary: glossary/index.md
+  - References: references/index.md
