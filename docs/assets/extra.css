@@ -1,0 +1,67 @@
+/* Modern & Clean UI Enhancements for MkDocs Material */
+
+/* Soft background and typography improvements */
+:root {
+  --md-primary-fg-color: #2563eb;
+  --md-accent-fg-color: #0d9488;
+  --md-text-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --md-code-font: "Fira Code", monospace;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1e293b;
+  --md-accent-fg-color: #38bdf8;
+}
+
+/* Sidebar cleanliness */
+.md-nav__item {
+  font-size: 0.85rem;
+  padding: 2px 0;
+}
+
+.md-nav__link {
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.md-nav__link:hover {
+  background-color: rgba(37, 99, 235, 0.08);
+}
+
+/* Clean cards for main content */
+.md-content article {
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.md-typeset h2 {
+  font-weight: 600;
+  margin-top: 2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var-md-default-fg-color--lightest;
+}
+
+/* Admonitions styling */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Tables styling */
+.md-typeset table:not([class]) {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Code block rounded corners */
+.md-typeset pre > code {
+  border-radius: 8px;
+}
