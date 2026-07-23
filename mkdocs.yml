@@ -103,6 +103,20 @@ nav:
       - Cloning a Repository: workflow/cloning-repository.md
       - Creating a Pull Request: workflow/pull-request.md
       - Adding Hosts to Zabbix: workflow/zabbix-adding-hosts.md
+  - Zabbix User Manual:
+      - Overview: zabbix-manual/index.md
+      - 1. Software Requirements: zabbix-manual/software-requirements.md
+      - 2. Setup Ubuntu Server: zabbix-manual/setup-ubuntu-server.md
+      - 3. Install Zabbix Docker: zabbix-manual/install-zabbix-docker.md
+      - 4. Add Hosts: zabbix-manual/add-hosts.md
+      - 5. SNMP Traps: zabbix-manual/snmp-traps.md
+      - 6. Creating Map: zabbix-manual/creating-map.md
+      - Trigger Bandwidth: zabbix-manual/trigger-bandwidth.md
+      - Line Notify: zabbix-manual/line-notify.md
+      - Add External MIBs: zabbix-manual/add-external-mibs.md
+      - Import Template: zabbix-manual/import-template.md
+      - External Alert: zabbix-manual/external-alert.md
+      - External Check: zabbix-manual/external-check.md
   - Tutorials: tutorials/index.md
   - Standards: standards/index.md
   - Tools: tools/index.md

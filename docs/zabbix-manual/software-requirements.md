@@ -1,0 +1,73 @@
+![_User Mannal](https://github.com/lersakk/ZabbixUserManual/assets/106941759/f81daa56-cdc6-4104-b17c-90929a39dd8b)
+
+
+# Oracle VM VirtualBox
+Go to [Oracle VM VirtualBox](https://www.virtualbox.org/) For Download
+
+## Step 1 Download Oracle VM VirtualBox
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/a439b7c4-e803-4fea-b611-86c1c3423cae" width="80%">
+
+<br>
+
+## Step 2 Click this file for setup
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/32f65eaf-8ab8-4d2d-bef9-2338f34047dd" width="80%">
+
+<br>
+
+## Step 3 Finished Install
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/dd70dd05-d5bd-4262-a1e1-8705a488cbf4" width="80%">
+
+<br><br>
+
+# Ubuntu Server
+Go to [Ubuntu Server](https://ubuntu.com/download/server) For Download
+
+## Step 1 : Download Ubuntu Server
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/7c2fa1c7-42da-4780-81ee-733941d33f6f" width="80%">
+
+#
+
+## Step 2 : Create Virtual Machine
+
+~~~
+Name : [NAME-YOUR-SERVER]
+
+ISO Image : [SELECT-FILE-ISO]
+~~~
+
+__And Than Click "Next"__
+
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/136166133/780c7017-de97-486a-bba9-e0063c9cd9b0" width="80%">
+
+<br>
+
+## Step 3 : Setup Hardware eg. Base Memory, Processer
+
+__And Than Click "Next"__
+
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/17040a27-cfe4-40d6-aacd-a4763664d55b" width="80%">
+
+<br>
+
+## Step 4 : Create Virtual Hard Disk
+
+__And Than Click "Next"__
+
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/b64015ac-cb5e-478b-aea5-dad7cbd42ebc" width="80%">
+
+<br>
+
+## Step 5 : Review Your setup and Click "Finish" For Finish install
+
+__And Than Click "Next"__
+
+<img src="https://github.com/lersakk/ZabbixUserManual/assets/106941759/3ece8a43-6239-40f4-b6d8-e440e4dcf9ee" width="80%">
+
+<br><br>
+
+## Step to Setup Ubuntu Server 
+
+# [Setup Ubuntu Server](setup-ubuntu-server.md) 
+
+
+
