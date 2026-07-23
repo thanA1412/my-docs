@@ -1,4 +1,4 @@
-site_name: Knowledge Base & SOP Portal
+site_name: Centralized Knowledge Base & SOP Portal
 site_description: Enterprise Knowledge Base and Standard Operating Procedures.
 site_author: Enterprise Operations Team
 site_url: https://thanA1412.github.io/my-docs/
@@ -13,12 +13,10 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
-    - navigation.path
     - navigation.top
     - navigation.footer
+    - navigation.path
     - search.suggest
     - search.highlight
     - search.share
@@ -93,40 +91,40 @@ extra:
 
 nav:
   - Home: index.md
-  - Getting Started: getting-started/index.md
-  - Installation Guides:
+  - 🚀 Getting Started: getting-started/index.md
+  - 📦 Installation Guides:
       - Overview: installation/index.md
       - Installing Git: installation/git.md
       - Installing Docker Desktop: installation/docker-desktop.md
-  - Workflows & SOPs:
+  - 🔄 Workflows & SOPs:
       - Overview: workflow/index.md
       - Cloning a Repository: workflow/cloning-repository.md
       - Creating a Pull Request: workflow/pull-request.md
       - Adding Hosts to Zabbix: workflow/zabbix-adding-hosts.md
-  - Zabbix User Manual:
+  - 🖥️ Zabbix User Manual:
       - Overview: zabbix-manual/index.md
-      - 🚀 Setup & Installation:
+      - Setup & Installation:
           - 1. Software Requirements: zabbix-manual/software-requirements.md
           - 2. Setup Ubuntu Server: zabbix-manual/setup-ubuntu-server.md
           - 3. Install Zabbix Docker: zabbix-manual/install-zabbix-docker.md
-      - 🛠️ Configuration & Monitoring:
+      - Configuration & Monitoring:
           - 4. Add Hosts: zabbix-manual/add-hosts.md
           - 5. SNMP Traps: zabbix-manual/snmp-traps.md
           - 6. Creating Map: zabbix-manual/creating-map.md
           - Trigger Bandwidth: zabbix-manual/trigger-bandwidth.md
           - Add External MIBs: zabbix-manual/add-external-mibs.md
           - Import Template: zabbix-manual/import-template.md
-      - 🔔 Alerts & Notifications:
+      - Alerts & Notifications:
           - Line Notify: zabbix-manual/line-notify.md
           - External Alert: zabbix-manual/external-alert.md
           - External Check: zabbix-manual/external-check.md
-  - Tutorials: tutorials/index.md
-  - Standards: standards/index.md
-  - Tools: tools/index.md
-  - Troubleshooting:
+  - 📚 Tutorials: tutorials/index.md
+  - 📏 Standards: standards/index.md
+  - 🔧 Tools: tools/index.md
+  - 🚨 Troubleshooting:
       - Overview: troubleshooting/index.md
       - Common Git Errors: troubleshooting/git-errors.md
-  - FAQ: faq/index.md
-  - Checklists: checklist/index.md
-  - Glossary: glossary/index.md
-  - References: references/index.md
+  - ❓ FAQ: faq/index.md
+  - ✅ Checklists: checklist/index.md
+  - 📖 Glossary: glossary/index.md
+  - 🔗 References: references/index.md

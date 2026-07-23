@@ -1,12 +1,33 @@
-# Workflows & Standard Operating Procedures (SOP)
+# 🔄 Workflows & Standard Operating Procedures (SOP)
 
-Welcome to the **Workflows & SOP** directory. This section contains official operational procedures for day-to-day operations across engineering, infrastructure, and operations.
+Select a workflow procedure below to follow step-by-step instructions.
 
-## Available Procedures
+---
 
-- **[Cloning a Repository](cloning-repository.md)** — Procedure for cloning Git repositories locally via HTTPS and SSH.
-- **[Creating Your First Pull Request](pull-request.md)** — Standard workflow for submitting code and documentation changes.
-- **[Adding Hosts to Zabbix](zabbix-adding-hosts.md)** — Enterprise SOP for onboarding network switches (HPE/Aruba/Cisco), servers (HPE/Dell), and storage (Dell EMC Isilon) into Zabbix monitoring.
+<div class="grid cards" markdown>
 
-> [!IMPORTANT]
-> All procedures must be strictly executed without skipping steps.
+-   ### 🔌 Onboarding Hosts to Zabbix
+
+    ---
+
+    Standard Operating Procedure for adding HPE, Aruba, Cisco switches, HPE & Dell servers, and Dell EMC Isilon storage to Zabbix monitoring.
+
+    [Open Zabbix SOP →](zabbix-adding-hosts.md){ .card-link }
+
+-   ### 📥 Cloning a Repository
+
+    ---
+
+    Procedure for cloning remote Git repositories to your local workstation using HTTPS or SSH.
+
+    [Open Cloning Guide →](cloning-repository.md){ .card-link }
+
+-   ### 🔀 Creating a Pull Request
+
+    ---
+
+    Standard workflow for making changes on a feature branch and submitting Pull Requests for peer review.
+
+    [Open PR Guide →](pull-request.md){ .card-link }
+
+</div>

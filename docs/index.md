@@ -1,54 +1,97 @@
-# Centralized Knowledge Base & Standard Operating Procedures
+# Knowledge Base & SOP Directory
 
-Welcome to the **Centralized Knowledge Base and Standard Operating Procedure (SOP) System**. This portal serves as the single source of truth for all operational procedures, installation guides, troubleshooting protocols, and technical standards across our infrastructure and development teams.
-
-> [!NOTE]
-> **Core Principle**: All documentation in this repository is written assuming the reader is a complete beginner. Every technical term is defined, every step is detailed, and verification criteria are provided for every process.
+Welcome to the **Centralized Knowledge Base and Standard Operating Procedure (SOP) Portal**. Select a category card below or use the left navigation sidebar tab to browse procedures.
 
 ---
 
-## 🚀 Quick Start Guide
+<div class="grid cards" markdown>
 
-New team member? Start here to get your development and operations environment configured:
+-   ### 🚀 Getting Started
 
-1. **[Installing Git](installation/git.md)** — Configure version control on Windows, macOS, or Linux.
-2. **[Cloning a Repository](workflow/cloning-repository.md)** — Download project repositories to your local computer.
-3. **[Creating Your First Pull Request](workflow/pull-request.md)** — Submit changes for team review.
-4. **[Adding Hosts to Zabbix](workflow/zabbix-adding-hosts.md)** — Enterprise SOP for monitoring switches, servers, and storage.
+    ---
+
+    Essential orientation steps, account setup, and initial environment configuration for new team members.
+
+    [Explore Getting Started →](getting-started/index.md){ .card-link }
+
+-   ### 📦 Installation Guides
+
+    ---
+
+    Zero-assumption step-by-step guides for installing Git, Docker Desktop, tools, and developer environments.
+
+    [View Installation Guides →](installation/index.md){ .card-link }
+
+-   ### 🔄 Workflows & SOPs
+
+    ---
+
+    Official Standard Operating Procedures including cloning repositories, submitting Pull Requests, and Zabbix host onboarding.
+
+    [View Workflows & SOPs →](workflow/index.md){ .card-link }
+
+-   ### 🖥️ Zabbix User Manual
+
+    ---
+
+    Complete user manual for Zabbix server setup, Docker deployment, host onboarding, SNMP Traps, and Line notifications.
+
+    [Open Zabbix Manual →](zabbix-manual/index.md){ .card-link }
+
+-   ### 🚨 Troubleshooting
+
+    ---
+
+    Root-cause diagnostics and resolution walkthroughs for common Git terminal errors, permissions, and network failures.
+
+    [Open Troubleshooting →](troubleshooting/index.md){ .card-link }
+
+-   ### 📏 Standards & Checklists
+
+    ---
+
+    Document writing conventions, architectural standards, and operational audit checklists.
+
+    [View Standards →](standards/index.md){ .card-link }
+
+-   ### 📖 Glossary & References
+
+    ---
+
+    Definitions of technical terms, enterprise acronyms, and links to external vendor documentation.
+
+    [View Glossary →](glossary/index.md){ .card-link }
+
+</div>
 
 ---
 
-## 🗂️ Documentation Categories
+## 📢 Latest Featured Documents
 
-| Category | Description | Quick Link |
-| :--- | :--- | :--- |
-| 🚀 **Getting Started** | Essential onboarding information and initial system setup. | [Explore Getting Started](getting-started/index.md) |
-| 🛠️ **Installation** | Step-by-step guides for installing tools, agents, and software. | [Explore Installation Guides](installation/index.md) |
-| 🔄 **Workflows & SOPs** | Official standard operating procedures for daily operations. | [Explore Workflows](workflow/index.md) |
-| 📚 **Tutorials** | In-depth educational guides for mastering internal systems. | [Explore Tutorials](tutorials/index.md) |
-| 📏 **Standards** | Architectural conventions, coding standards, and security policies. | [Explore Standards](standards/index.md) |
-| 🔧 **Tools** | Inventory and usage manuals for company software & hardware. | [Explore Tools](tools/index.md) |
-| 🚨 **Troubleshooting** | Diagnostics and resolution procedures for common errors. | [Explore Troubleshooting](troubleshooting/index.md) |
-| ❓ **FAQ** | Answers to frequently asked operational questions. | [Explore FAQ](faq/index.md) |
-| ✅ **Checklists** | Verification lists for releases, maintenance, and audits. | [Explore Checklists](checklist/index.md) |
-| 📖 **Glossary** | Definitions of technical acronyms and domain terms. | [Explore Glossary](glossary/index.md) |
-| 🔗 **References** | External links, vendor manuals, and architectural diagrams. | [Explore References](references/index.md) |
+<div class="grid cards" markdown>
 
----
+-   ### 🔌 Onboarding Hosts to Zabbix (SOP)
 
-## 📢 Latest System Updates
+    ---
 
-- **Zabbix Onboarding SOP**: Added comprehensive guide for adding HPE/Aruba/Cisco switches, HPE ProLiant & Dell servers, and Dell EMC Isilon storage to Zabbix.
-- **Git & Workflow Standard**: Published standardized 14-section procedures for Git installation, repository cloning, and Pull Request workflows.
-- **Dark Mode Support**: Full support for dark theme and high-contrast accessibility.
+    Complete guide for adding HPE/Aruba/Cisco switches, HPE/Dell rack servers, and Dell EMC Isilon storage arrays.
 
----
+    [Read Zabbix SOP →](workflow/zabbix-adding-hosts.md){ .card-link }
 
-## ✍️ Contribution Guide
+-   ### 🛠️ Installing Git Version Control
 
-We encourage continuous improvement of our documentation.
+    ---
 
-1. Ensure every new document adheres to the **[14-Section Document Template](standards/index.md)**.
-2. Verify all internal relative links before submitting your changes.
-3. Test locally using `mkdocs serve`.
-4. Open a Pull Request for review by the documentation maintainers.
+    Step-by-step installation instructions for Windows, macOS, and Ubuntu Linux.
+
+    [Read Git Guide →](installation/git.md){ .card-link }
+
+-   ### 🐳 Installing Docker Desktop
+
+    ---
+
+    Guide to installing Docker Desktop with WSL2 container engine on Windows 10/11.
+
+    [Read Docker Guide →](installation/docker-desktop.md){ .card-link }
+
+</div>

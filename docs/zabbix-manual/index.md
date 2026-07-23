@@ -1,27 +1,123 @@
-# ZabbixUserManual
-![zabbix](https://github.com/lersakk/ZabbixUserManual/assets/136166133/73df118a-760a-41a8-b155-0ead08eb73a0)
+# 🖥️ Zabbix User Manual Directory
 
-## Step from Installation
+Welcome to the **Zabbix User Manual**. Select a topic card below to view the guide.
 
-### [1. Install Software Requirements](software-requirements.md)  
+---
 
-### [2. Setup Ubuntu Server](setup-ubuntu-server.md)
+## 🚀 Setup & Installation
 
-### [3. Install Zabbix](install-zabbix-docker.md)
+<div class="grid cards" markdown>
 
-### [4. Add Host](add-hosts.md)
+-   ### 1. Software Requirements
 
-### [5. SNMP TRAPS](snmp-traps.md)
+    ---
 
-### [6. Create Map](creating-map.md)
+    Prerequisite software setup including Oracle VM VirtualBox and Ubuntu Server ISO downloads.
 
-## Options
-#### [Triger Bandwith](trigger-bandwidth.md)
-#### [Line Notify](line-notify.md)
-#### [Add MIB](add-external-mibs.md)
+    [Open Guide →](software-requirements.md){ .card-link }
 
+-   ### 2. Setup Ubuntu Server
 
-## Template recommend
-#### [How To Import Template](import-template.md)
-#### [Ping Smoke](https://github.com/komeiy/Smokeping_Zabbix)
+    ---
 
+    Step-by-step guide to installing and configuring Ubuntu Server 22.04 LTS.
+
+    [Open Guide →](setup-ubuntu-server.md){ .card-link }
+
+-   ### 3. Install Zabbix Docker
+
+    ---
+
+    Deploying Zabbix Server, PostgreSQL, and Web Interface via Docker Compose.
+
+    [Open Guide →](install-zabbix-docker.md){ .card-link }
+
+</div>
+
+---
+
+## 🛠️ Configuration & Monitoring
+
+<div class="grid cards" markdown>
+
+-   ### 4. Add Hosts
+
+    ---
+
+    Instructions for adding network hosts and server agents into Zabbix frontend.
+
+    [Open Guide →](add-hosts.md){ .card-link }
+
+-   ### 5. SNMP Traps
+
+    ---
+
+    Configuring Zabbix SNMP Trap daemon to catch network events.
+
+    [Open Guide →](snmp-traps.md){ .card-link }
+
+-   ### 6. Creating Map
+
+    ---
+
+    Designing interactive visual network topology maps in Zabbix.
+
+    [Open Guide →](creating-map.md){ .card-link }
+
+-   ### Trigger Bandwidth
+
+    ---
+
+    Setting up interface bandwidth utilization trigger alerts.
+
+    [Open Guide →](trigger-bandwidth.md){ .card-link }
+
+-   ### Add External MIBs
+
+    ---
+
+    Importing custom vendor MIB files into SNMP daemon.
+
+    [Open Guide →](add-external-mibs.md){ .card-link }
+
+-   ### Import Template
+
+    ---
+
+    Importing XML/YAML templates for third-party hardware.
+
+    [Open Guide →](import-template.md){ .card-link }
+
+</div>
+
+---
+
+## 🔔 Alerts & Notifications
+
+<div class="grid cards" markdown>
+
+-   ### Line Notify Integration
+
+    ---
+
+    Connecting Zabbix alerts to Line messaging API.
+
+    [Open Guide →](line-notify.md){ .card-link }
+
+-   ### External Alert Scripts
+
+    ---
+
+    Writing custom external alert scripts for custom notifications.
+
+    [Open Guide →](external-alert.md){ .card-link }
+
+-   ### External Check Scripts
+
+    ---
+
+    Using custom shell scripts for external metric checking.
+
+    [Open Guide →](external-check.md){ .card-link }
+
+</div>

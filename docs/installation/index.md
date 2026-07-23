@@ -1,11 +1,25 @@
-# Installation Guides Overview
+# 📦 Installation Guides
 
-Welcome to the **Installation Guides** directory. Every guide in this section provides zero-assumption, step-by-step instructions for installing operating system software, developer utilities, and enterprise agents.
+Welcome to the **Installation Guides** directory. Select a card below to open the complete step-by-step setup procedure.
 
-## Available Installation Procedures
+---
 
-- **[Installing Git](git.md)** — Step-by-step installation for Windows, macOS, and Linux.
-- **[Installing Docker Desktop](docker-desktop.md)** — Step-by-step setup of Docker Desktop with WSL2 container runtime on Windows.
+<div class="grid cards" markdown>
 
-> [!NOTE]
-> All guides in this section follow the mandatory 14-section documentation structure.
+-   ### 🛠️ Installing Git
+
+    ---
+
+    Step-by-step installation walkthrough for Windows, macOS, and Ubuntu Linux with global identity setup.
+
+    [Open Git Guide →](git.md){ .card-link }
+
+-   ### 🐳 Installing Docker Desktop
+
+    ---
+
+    Guide to installing Docker Desktop with WSL2 container runtime engine on Windows 10 and 11.
+
+    [Open Docker Guide →](docker-desktop.md){ .card-link }
+
+</div>

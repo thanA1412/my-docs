@@ -1,67 +1,83 @@
-/* Modern & Clean UI Enhancements for MkDocs Material */
+/* Modern Card-Based UI & Vertical Sidebar Styling */
 
-/* Soft background and typography improvements */
 :root {
   --md-primary-fg-color: #2563eb;
-  --md-accent-fg-color: #0d9488;
+  --md-accent-fg-color: #0284c7;
   --md-text-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --md-code-font: "Fira Code", monospace;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #1e293b;
+  --md-primary-fg-color: #0f172a;
   --md-accent-fg-color: #38bdf8;
 }
 
-/* Sidebar cleanliness */
-.md-nav__item {
-  font-size: 0.85rem;
-  padding: 2px 0;
+/* Vertical Sidebar Tab Styling */
+.md-sidebar--primary .md-nav--primary > .md-nav__list > .md-nav__item {
+  margin-bottom: 4px;
 }
 
-.md-nav__link {
-  border-radius: 6px;
-  transition: background-color 0.2s ease, color 0.2s ease;
+.md-sidebar--primary .md-nav__link {
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 8px 12px;
+  transition: all 0.2s ease-in-out;
 }
 
-.md-nav__link:hover {
-  background-color: rgba(37, 99, 235, 0.08);
-}
-
-/* Clean cards for main content */
-.md-content article {
-  line-height: 1.7;
-  font-size: 0.95rem;
-}
-
-.md-typeset h1 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  margin-bottom: 1.5rem;
-}
-
-.md-typeset h2 {
+.md-sidebar--primary .md-nav__link--active {
+  background-color: rgba(37, 99, 235, 0.12);
+  color: var(--md-primary-fg-color);
   font-weight: 600;
-  margin-top: 2rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 1px solid var-md-default-fg-color--lightest;
 }
 
-/* Admonitions styling */
-.md-typeset .admonition,
-.md-typeset details {
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+/* Card Box Grid System */
+.grid.cards > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
 }
 
-/* Tables styling */
-.md-typeset table:not([class]) {
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+.grid.cards > ul > li {
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 12px;
+  padding: 1.25rem;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-/* Code block rounded corners */
-.md-typeset pre > code {
-  border-radius: 8px;
+.grid.cards > ul > li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -8px rgba(37, 99, 235, 0.15);
+  border-color: var(--md-primary-fg-color);
+}
+
+.grid.cards > ul > li hr {
+  margin: 0.75rem 0;
+  border-color: var(--md-default-fg-color--lightest);
+}
+
+.grid.cards > ul > li a.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--md-primary-fg-color);
+  text-decoration: none;
+  margin-top: 0.5rem;
+}
+
+.grid.cards > ul > li a.card-link:hover {
+  text-decoration: underline;
+}
+
+/* Content spacing */
+.md-content article {
+  line-height: 1.75;
 }
