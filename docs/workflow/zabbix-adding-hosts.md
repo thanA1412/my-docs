@@ -27,19 +27,19 @@ This Standard Operating Procedure (SOP) provides step-by-step instructions for a
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: New Infrastructure Device Provisioned] --> B{Determine Host Category}
-    B -->|Network Switch: HPE / Aruba / Cisco| C[Configure SNMP v2c/v3 on Switch CLI]
-    B -->|Physical Server: HPE DL / Dell| D[Enable iLO/iDRAC Redfish/SNMP & Install Zabbix Agent]
-    B -->|Storage: Dell EMC Isilon| E[Enable SNMP Service in OneFS Web Admin]
-    C --> F[Log into Zabbix Web Portal]
+    A["Start: New Infrastructure Device Provisioned"] --> B{"Determine Host Category"}
+    B -->|"Network Switch: HPE / Aruba / Cisco"| C["Configure SNMP v2c/v3 on Switch CLI"]
+    B -->|"Physical Server: HPE DL / Dell"| D["Enable iLO/iDRAC Redfish/SNMP and Install Zabbix Agent"]
+    B -->|"Storage: Dell EMC Isilon"| E["Enable SNMP Service in OneFS Web Admin"]
+    C --> F["Log into Zabbix Web Portal"]
     D --> F
     E --> F
-    F --> G[Navigate to Configuration -> Hosts -> Create Host]
-    G --> H[Enter Hostname, Groups, and SNMP/Agent Interface IPs]
-    H --> I[Link Official Zabbix Hardware Template]
-    I --> J[Set Host Macro: {$SNMP_COMMUNITY}]
-    J --> K[Save Host & Verify Green Status Badge]
-    K --> L[Verify Latest Data & Automated Triggers]
+    F --> G["Navigate to Configuration -> Hosts -> Create Host"]
+    G --> H["Enter Hostname, Groups, and SNMP/Agent Interface IPs"]
+    H --> I["Link Official Zabbix Hardware Template"]
+    I --> J["Set Host Macro: SNMP_COMMUNITY"]
+    J --> K["Save Host and Verify Green Status Badge"]
+    K --> L["Verify Latest Data and Automated Triggers"]
 ```
 
 ## 7. Step-by-Step Guide

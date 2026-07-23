@@ -24,12 +24,12 @@ This document provides complete instructions for installing Docker Desktop on Wi
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: Check Windows Hardware Virtualization] --> B[Enable WSL 2 Feature in Windows]
-    B --> C[Download Docker Desktop Installer]
-    C --> D[Run Setup Wizard & Select WSL2 Engine]
-    D --> E[Reboot Windows Computer]
-    E --> F[Launch Docker Desktop Application]
-    F --> G[Verify Installation with hello-world Container]
+    A["Start: Check Windows Hardware Virtualization"] --> B["Enable WSL 2 Feature in Windows"]
+    B --> C["Download Docker Desktop Installer"]
+    C --> D["Run Setup Wizard and Select WSL2 Engine"]
+    D --> E["Reboot Windows Computer"]
+    E --> F["Launch Docker Desktop Application"]
+    F --> G["Verify Installation with hello-world Container"]
 ```
 
 ## 7. Step-by-Step Guide

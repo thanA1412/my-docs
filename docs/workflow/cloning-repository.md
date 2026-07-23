@@ -22,15 +22,15 @@ This procedure details how to safely copy (clone) a remote software or documenta
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: Navigate to GitHub Repository] --> B[Click Code Button & Copy URL]
-    B --> C{Choose Method}
-    C -->|HTTPS URL| D[Copy https://github.com/... URL]
-    C -->|SSH URL| E[Copy git@github.com:... URL]
-    D --> F[Open Local Terminal]
+    A["Start: Navigate to GitHub Repository"] --> B["Click Code Button and Copy URL"]
+    B --> C{"Choose Method"}
+    C -->|"HTTPS URL"| D["Copy HTTPS URL"]
+    C -->|"SSH URL"| E["Copy SSH URL"]
+    D --> F["Open Local Terminal"]
     E --> F
-    F --> G[Run git clone <URL>]
-    G --> H[Navigate into Project Directory: cd <folder>]
-    H --> I[Verify Active Branch: git status]
+    F --> G["Run git clone"]
+    G --> H["Navigate into Project Directory: cd folder"]
+    H --> I["Verify Active Branch: git status"]
 ```
 
 ## 7. Step-by-Step Guide

@@ -21,14 +21,14 @@ This document provides complete instructions for proposing changes to a project 
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: Main Branch Clean] --> B[Sync Main: git pull origin main]
-    B --> C[Create Feature Branch: git checkout -b feature/name]
-    C --> D[Make File Edits & Test Locally]
-    D --> E[Stage & Commit Changes: git add . && git commit]
-    E --> F[Push Branch to Remote: git push -u origin feature/name]
-    F --> G[Open GitHub Repository Page]
-    G --> H[Click Compare & Pull Request]
-    H --> I[Fill PR Template & Submit for Review]
+    A["Start: Main Branch Clean"] --> B["Sync Main: git pull origin main"]
+    B --> C["Create Feature Branch: git checkout -b feature/name"]
+    C --> D["Make File Edits and Test Locally"]
+    D --> E["Stage and Commit Changes: git add . and git commit"]
+    E --> F["Push Branch to Remote: git push -u origin feature/name"]
+    F --> G["Open GitHub Repository Page"]
+    G --> H["Click Compare and Pull Request"]
+    H --> I["Fill PR Template and Submit for Review"]
 ```
 
 ## 7. Step-by-Step Guide

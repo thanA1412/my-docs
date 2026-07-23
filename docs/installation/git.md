@@ -24,17 +24,17 @@ This document provides complete, zero-assumption step-by-step instructions for i
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: Identify OS] --> B{Choose OS}
-    B -->|Windows| C[Download Git for Windows Installer]
-    B -->|macOS| D[Run Homebrew or Xcode Command Line Tools]
-    B -->|Linux| E[Run APT Package Manager]
-    C --> F[Execute Setup Wizard with Default Settings]
-    D --> G[Wait for Automated Installation]
+    A["Start: Identify OS"] --> B{"Choose OS"}
+    B -->|"Windows"| C["Download Git for Windows Installer"]
+    B -->|"macOS"| D["Run Homebrew or Xcode Command Line Tools"]
+    B -->|"Linux"| E["Run APT Package Manager"]
+    C --> F["Execute Setup Wizard with Default Settings"]
+    D --> G["Wait for Automated Installation"]
     E --> G
-    F --> H[Open Terminal / PowerShell]
+    F --> H["Open Terminal / PowerShell"]
     G --> H
-    H --> I[Configure Global User Name & Email]
-    I --> J[Verify Git Installation via Version Check]
+    H --> I["Configure Global User Name and Email"]
+    I --> J["Verify Git Installation via Version Check"]
 ```
 
 ## 7. Step-by-Step Guide

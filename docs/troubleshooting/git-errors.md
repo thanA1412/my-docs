@@ -21,11 +21,11 @@ This document provides exact diagnostic procedures and step-by-step resolution s
 ## 6. Workflow Overview
 ```mermaid
 graph TD
-    A[Start: Git Error Occurs] --> B{Identify Error Message}
-    B -->|Permission denied publickey| C[Fix SSH Key / Use HTTPS Token]
-    B -->|updates were rejected / non-fast-forward| D[Run git pull --rebase origin main]
-    B -->|You are in detached HEAD state| E[Checkout Branch: git checkout main]
-    B -->|Automatic merge failed| F[Open File, Resolve Markers, Commit]
+    A["Start: Git Error Occurs"] --> B{"Identify Error Message"}
+    B -->|"Permission denied publickey"| C["Fix SSH Key or Use HTTPS Token"]
+    B -->|"updates were rejected / non-fast-forward"| D["Run git pull --rebase origin main"]
+    B -->|"You are in detached HEAD state"| E["Checkout Branch: git checkout main"]
+    B -->|"Automatic merge failed"| F["Open File, Resolve Markers, Commit"]
 ```
 
 ## 7. Step-by-Step Guide & Resolution Procedures
